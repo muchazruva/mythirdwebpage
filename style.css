@@ -1,0 +1,137 @@
+
+/* === Sunny Side Bistro CSS === */
+
+/* GENERAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY STYLE */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #fffaf3;
+  color: #333;
+  line-height: 1.6;
+  padding: 0;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  background-color: #f5b041;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* NAVIGATION MENU */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #333;
+}
+
+/* MAIN CONTENT */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* HEADINGS */
+h2 {
+  color: #c0392b;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #f5b041;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* PARAGRAPHS */
+p {
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+/* IMAGES AND FIGURES */
+figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+figure img {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+figcaption {
+  font-style: italic;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* FOOTER */
+footer {
+  background-color: #f5b041;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.95em;
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  main {
+    margin: 20px;
+  }
+}/* Dark Mode */
+.dark-mode {
+  background-color: #111;
+  color: white;
+}
+
+/* Dropdown menu */
+.dropdown {
+  display: none;
+  position: absolute;
+  background: #eee;
+  padding: 10px;
+  list-style: none;
+}
+
